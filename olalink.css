@@ -1,0 +1,308 @@
+/* style.css */
+
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  padding-bottom: 1000px;
+}
+
+/* Header styling */
+header {
+  background: linear-gradient(to right, white, lightgrey);
+  color: black;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.logo p{
+  padding-top: 7px;
+  padding-left: 5px;
+}
+
+.navbar ul.menu {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.navbar ul.menu > li {
+  position: relative;
+}
+
+.navbar ul.menu > li > a {
+  color: black;
+  text-decoration: none;
+  padding: 8px 12px;
+  display: block;
+}
+
+.navbar ul.dropdown {
+  display: none;
+  position: absolute;
+  background-color: #333;
+  list-style: none;
+  top: 100%;
+  left: 0;
+  min-width: 160px;
+  z-index: 1000;
+}
+
+.navbar ul.dropdown li a {
+  color: white;
+  padding: 10px;
+  display: block;
+  text-decoration: none;
+}
+
+.navbar ul.menu > li:hover > ul.dropdown {
+  display: block;
+}
+
+/* Hero Slider */
+.hero {
+  width: 100%;
+  height: 500px;
+  position: relative;
+  overflow: hidden;
+}
+
+.slides {
+  display: flex;
+  width: 300%;
+  height: 100%;
+  animation: slideShow 30s infinite;
+}
+
+.slide {
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: 1;
+  justify-content: center;
+  align-items: center;
+}
+
+@keyframes slideShow {
+  0% {
+    transform: translateX(0%);
+  }
+
+  25% {
+    transform: translateX(-35%);
+  }
+
+  45% {
+    transform: translateX(-45.99%);
+  }
+  55% {
+    transform: translateX(-66.65%);
+  }
+
+  100% {
+    transform: translateX(0%);
+  }
+
+
+}
+
+.bounce {
+  width: 300px; /* Adjust size as needed */
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-30px);
+  }
+  60% {
+    transform: translateY(-15px);
+  }
+}
+
+.bounce-logo {
+  width: 50px; /* Adjust size as needed */
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce-logo {
+  0%, 20%, 50%, 80%, 100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-30px);
+  }
+  60% {
+    transform: translateY(-15px);
+  }
+}
+
+
+
+
+.active{
+  background-color: #ffffff;
+}
+
+.hero-image-2{
+  width: 700px;
+}
+
+.slide h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+  color: black;
+}
+
+.slide p {
+  font-size: 24px;
+  color: black;
+}
+
+.slide-3-word h1,
+.slide-3-word p{
+  color: rgb(247, 247, 247);
+}
+
+.explore{
+  padding: 10px 25px 10px 25px;
+  border-radius: 20px;
+  border: none;
+  color: #ccc;
+  margin-top: 15px;
+}
+
+.explore-1{
+  padding: 10px 25px 10px 25px;
+  border-radius: 20px;
+  border: none;
+  color: #ccc;
+  margin-top: 15px;
+  margin-left: 230px;
+  border: 1px solid black;
+}
+
+.explore a{
+  text-decoration: none;
+  color: black;
+}
+
+.explore-1 a{
+  text-decoration: none;
+  color: black;
+}
+.section-one{
+    display: flex;
+    margin-top: 30px;
+}
+
+.box-one{
+    display: flex;
+    flex-direction: 1;
+    flex-wrap: wrap;
+    justify-content: center;
+    row-gap: 5px;
+    column-gap: 5px;
+    padding-top: 20px;
+}
+
+.boxes{
+    width: 350px;
+    height: 270px;
+    border-radius: 3px;
+    box-sizing: border-box;
+    padding: 20px 0px 0px 20px;
+      box-shadow: 0 4px 9px rgba(0, 0, 0, 0.2);
+}
+
+.boxes p{
+  padding-top: 20px;
+  font-weight: bold;
+}
+
+.gradient-link{
+  text-decoration: none;
+  color: royalblue;
+  font-weight: bold;
+  font-size: large;
+}
+
+.boxes img{
+  width: 70px;
+}
+
+.section-two{
+  text-align: center;
+  margin-top: 50px;
+}
+
+.section-two h1{
+  font-size: 35px;
+}
+
+.section-two p{
+  padding-top: 25px;
+  font-size: 18px;
+}
+
+.section-three {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+  justify-content: center;
+}
+
+.stat-box {
+  background-color: rgb(86, 86, 207);
+  border: 1px solid #ccc;
+  width: 300px;
+  height: 300px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  border: none;
+}
+
+.stat-box img{
+  width: 300px;
+  height: 350px;
+   object-fit: cover;
+  margin-top: 8px;
+  filter: brightness(50%);
+   border-radius: 20px;
+}
+
+.analysis{
+ transform: translateY(-200%);
+ color: #ffffff;
+}
+
+.stat-value {
+  font-size: 48px;
+  color: #ffffff;
+  margin-top: 20px;
+}
+
+.section-three{
+  margin-top: 100px;
+}
